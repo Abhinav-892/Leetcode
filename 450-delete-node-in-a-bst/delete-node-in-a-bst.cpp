@@ -12,13 +12,11 @@ public:
      }
      
     TreeNode* deleteNode(TreeNode* root, int key) {
-        
       if(root==NULL){
         return NULL ;
       }  
-
+      
      if(root->val==key){
-
     if(root->left==NULL && root->right==NULL){
         TreeNode* temp = root ;
         delete temp ;
